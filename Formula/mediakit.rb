@@ -7,16 +7,16 @@ class Mediakit < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RedAtman/mediakit/releases/download/v0.1.23/mediakit-macos-arm64"
-      sha256 "b37cb1e8c9b3020215f547fb0cd70e9af037fb05c8766013902f827615b02091"
+      url "https://github.com/RedAtman/mediakit/releases/download/v0.1.24/mediakit-macos-arm64"
+      sha256 "fb11acfd976ae19b079dd3c8d3e95319bc26bb1076b8f0c0143607a18433cea9"
 
       def install
         bin.install "mediakit-macos-arm64" => "mediakit"
       end
     end
     on_intel do
-      url "https://github.com/RedAtman/mediakit/releases/download/v0.1.23/mediakit-macos-x86_64"
-      sha256 "cdde25b13876b2330ce71a456589e4ddf4f96bd2fb181f1561d7002d2724582d"
+      url "https://github.com/RedAtman/mediakit/releases/download/v0.1.24/mediakit-macos-x86_64"
+      sha256 "f0dcaa9209163fc63999e8dc09dd8342a714a3d27b7f88b06ba77b6e89dda0db"
 
       def install
         bin.install "mediakit-macos-x86_64" => "mediakit"
@@ -25,8 +25,8 @@ class Mediakit < Formula
   end
 
   on_linux do
-    url "https://github.com/RedAtman/mediakit/releases/download/v0.1.23/mediakit-linux-x86_64"
-    sha256 "0dd2bb702550c14789dd55f6327d7908d8bc73a82b2bfaf47e8ffb8591fae0a0"
+    url "https://github.com/RedAtman/mediakit/releases/download/v0.1.24/mediakit-linux-x86_64"
+    sha256 "e7c2ad2f2be0f93b8d415b460fd73bd6f94a487b06865a46c83b440ddb17b05f"
 
     def install
       bin.install "mediakit-linux-x86_64" => "mediakit"
